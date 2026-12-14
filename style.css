@@ -701,14 +701,14 @@ img {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .resource-card:last-child {
+    .resource-grid > .resource-card:last-child:nth-child(odd) {
         grid-column: span 2;
 
         display: grid;
         grid-template-columns: 0.9fr 1.1fr;
     }
 
-    .resource-card:last-child > img {
+    .resource-grid > .resource-card:last-child:nth-child(odd) > img {
         height: 100%;
         min-height: 230px;
     }
@@ -843,12 +843,12 @@ img {
         grid-template-columns: 1fr;
     }
 
-    .resource-card:last-child {
+    .resource-grid > .resource-card:last-child:nth-child(odd) {
         grid-column: auto;
         display: block;
     }
 
-    .resource-card:last-child > img {
+    .resource-grid > .resource-card:last-child:nth-child(odd) > img {
         height: 190px;
         min-height: 0;
     }
@@ -887,4 +887,85 @@ img {
         padding-bottom: 22px;
     }
 
+}
+
+
+/* WEEK 2 - BEGINNER COURSES + COURSE AT A GLANCE */
+
+.beginner-section {
+    padding-top: 85px;
+    padding-bottom: 92px;
+}
+
+.glance-section {
+    background: #eef0e9;
+}
+
+.glance-inner {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: start;
+    gap: 45px;
+
+    padding-top: 70px;
+    padding-bottom: 75px;
+}
+
+.glance-inner h2 {
+    margin-top: 8px;
+
+    font-family: var(--serif);
+    font-size: clamp(28px, 3.5vw, 38px);
+    font-weight: normal;
+    letter-spacing: -1px;
+}
+
+.glance-list {
+    margin-top: 22px;
+    list-style: none;
+}
+
+.glance-list li {
+    padding: 13px 0;
+    border-bottom: 1px solid #d9ddd2;
+
+    font-family: var(--serif);
+    font-size: 18px;
+}
+
+.glance-total {
+    padding: 28px;
+    background: var(--green-dark);
+    color: white;
+}
+
+.glance-total .eyebrow {
+    color: #c2d0c1;
+}
+
+.glance-total p.total-text {
+    margin-top: 12px;
+
+    font-family: var(--serif);
+    font-size: 26px;
+    line-height: 1.3;
+}
+
+@media (max-width: 900px) {
+    .glance-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .beginner-section {
+        padding-top: 60px;
+        padding-bottom: 65px;
+    }
+
+    .glance-inner {
+        padding-top: 50px;
+        padding-bottom: 55px;
+    }
 }
